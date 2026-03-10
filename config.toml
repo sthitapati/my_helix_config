@@ -1,0 +1,21 @@
+theme = "default" # Or "catppuccin", "onedark", etc.
+
+[editor]
+line-number = "relative"   # The setting you asked for
+cursorline = true          # Highlights the line your cursor is on
+gutters = ["diagnostics", "line-numbers", "spacer", "diff"]
+auto-format = true
+idle-timeout = 50          # Makes the hover/completion popups feel snappier (default is 400ms)
+completion-trigger-len = 2 # Show autocomplete after typing 2 characters
+
+[editor.cursor-shape]
+insert = "bar"      # Thinner cursor in insert mode
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false # Show hidden files (like .env or .gitignore) in the picker
+
+[editor.indent-guides]
+render = true
+character = "┊" # Subtle vertical lines for nested Python code

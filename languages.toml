@@ -1,0 +1,27 @@
+# --- PYTHON SETUP ---
+[[language]]
+name = "python"
+language-servers = [ "pyright", "ruff" ]
+auto-format = true
+
+[language-server.pyright]
+command = "pyright-langserver"
+args = ["--stdio"]
+config = { python = { analysis = { autoImportCompletions = true } } }
+
+[language-server.ruff]
+command = "ruff"
+args = ["server"]
+
+# --- MARKDOWN SETUP ---
+[[language]]
+name = "markdown"
+language-servers = [ "marksman" ]
+
+[language.soft-wrap]
+enable = true
+wrap-at-text-width = true
+
+[language-server.marksman]
+command = "marksman"
+args = ["server"]
