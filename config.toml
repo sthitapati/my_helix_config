@@ -1,4 +1,4 @@
-theme = "default" # Or "catppuccin", "onedark", etc.
+theme = "kanagawa-dragon" # Or "catppuccin", "onedark", etc.
 
 [editor]
 line-number = "relative"   # The setting you asked for
@@ -19,3 +19,12 @@ hidden = false # Show hidden files (like .env or .gitignore) in the picker
 [editor.indent-guides]
 render = true
 character = "┊" # Subtle vertical lines for nested Python code
+
+[editor.statusline]
+left = ["mode", "spinner", "file-name", "read-only-indicator", "file-modification-indicator"]
+center = ["version-control"]
+right = ["diagnostics", "selections", "position", "position-percentage", "file-encoding", "file-type"]
+separator = ""
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
