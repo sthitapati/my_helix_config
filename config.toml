@@ -1,4 +1,4 @@
-theme = "kanagawa-dragon" # Or "catppuccin", "onedark", etc.
+theme = "tokyonight" # Or "catppuccin", "onedark", etc.
 
 [editor]
 line-number = "relative"   # The setting you asked for

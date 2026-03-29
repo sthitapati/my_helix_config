@@ -5,13 +5,14 @@ Personal configuration for [Helix editor](https://helix-editor.com/).
 ## Install
 
 ```bash
-git clone https://github.com/sthitapati/my_helix_config.git ~/.config/helix
+git clone https://github.com/sthitapati/my_helix_config.git /tmp/my_helix_config
+mkdir -p ~/.config/helix
+cp /tmp/my_helix_config/config.toml ~/.config/helix/
+cp /tmp/my_helix_config/languages.toml ~/.config/helix/
+rm -rf /tmp/my_helix_config
 ```
 
-> **Note:** This will overwrite your existing `~/.config/helix` directory. Back it up first if needed:
-> ```bash
-> mv ~/.config/helix ~/.config/helix.bak
-> ```
+This copies only the config files into `~/.config/helix`, leaving any existing `runtime/` directory (and other helix-managed files) untouched.
 
 ## What's Included
 
